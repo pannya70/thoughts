@@ -20,6 +20,10 @@ out/
 # Gradle files
 .gradle/
 build/
+# Gradle wrapper distribution (should not be committed)
+gradle-*/
+gradle*.zip
+# Keep gradle wrapper scripts and properties (gradlew, gradlew.bat, gradle/wrapper/)
 
 # Local configuration file (sdk path, etc)
 local.properties
